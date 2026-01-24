@@ -163,7 +163,7 @@ $(LOCM_LIB):
 		exit 1; \
 		fi
 	@printf "Trying to build the library in hopes of building the $(LDSCRIPT)"
-	$(Q)$(MAKE) -C $(OPENCM3_DIR) lib TARGETS="stm32/g0"
+	$(Q)$(MAKE) -C $(OPENCM3_DIR) lib TARGETS="stm32/g0 stm32/f4"
 
 %.images: %.bin %.hex %.srec %.list %.map
 	@printf "*** $* images generated ***\n"
